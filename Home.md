@@ -1,6 +1,7 @@
 The Objective of N42s solution is to provide:
 *     low touch fine grained monitoring to support 
 *     business reliability and predictability (Business SLA & Policies) to
+
 *     mission critical workloads in a dynamic, distributed and shared environments
 
 
