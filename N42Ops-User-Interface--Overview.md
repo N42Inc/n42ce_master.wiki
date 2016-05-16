@@ -10,5 +10,5 @@
 
 * [Content & Log Search](https://github.com/N42Inc/n42ce_master/wiki/Content & Log-Search): This provides contextual search on  the transactions that have had service guarantee violations and supporting information to infer potential reasons for these violations.
 
-* [Config](https://github.com/N42Inc/n42ce_master/wiki/Config): This page allows to configure SLAs based on the requirements and manage them. It allows you to define SLAs for hosts, services and service guarantee.	
+* Config: This page allows to configure SLAs based on the requirements and manage them. It allows you to define SLAs for hosts, services and service guarantee.	
  
