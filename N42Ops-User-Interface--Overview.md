@@ -1,4 +1,4 @@
-####**AxN42 User Interface:**
+####**N42Ops User Interface:**
 
 * [42 Monitoring](https://github.com/N42Inc/n42ce_master/wiki/42-Monitoring): 42 Monitoring page gives a quick view on the current health of the system and also provides the list of  services and servers that are currently deployed and running.
 
