@@ -1,13 +1,5 @@
 The Objective of N42s solution is to provide:
+    * low touch fine grained monitoring to support 
     * business reliability and predictability (Business SLA & Policies) to
-    * mission critical Workloads (Applications and Network Services) in a
-    * shared environment (Infrastructure)
+    * mission critical Workloads in a dynamic, distributed and shared environment (Infrastructure)
 
-N42 Solution
-      * AxN42 Server
-      * AxN42 Agents
-            o	Monitoring Agents
-            o	Enforcement Interfaces
-      * UI & REST services
-      * API
-      * CLI
