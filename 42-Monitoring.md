@@ -13,17 +13,6 @@ Clicking on the **Performance** subtab, shows additional information on business
 
 ![Screen Shot of Performance](https://github.com/networks42/N42/wiki/images/Performance.png)
 
-Clicking on the **Reliability** subtab, gives you the current and the defined value of the SLAs(compute reliability, storage reliability & network reliability) and any violations that are occurring in the services and servers. This is shown in the picture below.
-
-![Screen Shot of Reliability](https://github.com/networks42/N42/wiki/images/Reliability.png)
-
-Clicking on the **Security** subtab, shows key information regarding network anomalies and intrusions in firewall. This is shown in the picture below. 
-
-![Screen Shot of Security](https://github.com/networks42/N42/wiki/images/Security.png)
-
-Clicking on the **Availability** subtab, shows the defined and the current value of the SLAs related to infrastructure and also shows the number of violations that occur. This is shown in the picture below.
-
-![Screen Shot of Availability](https://github.com/networks42/N42/wiki/images/Availability.png)
 
 ***
 
