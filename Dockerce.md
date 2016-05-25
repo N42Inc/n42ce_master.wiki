@@ -53,3 +53,6 @@ In the SubSLA page,we can the communication path of Haproxy VM ,to which service
 We can the response time for each url in the following screen.
 ![subsla_haproxy_callurls](https://cloud.githubusercontent.com/assets/16559413/15549101/afd9198a-22c8-11e6-9751-99ae05ff9171.png)
 
+All errors and violations are systematically logged in a central repository and are available for review and analysis through the **Log Search** feature.  The simple and intuitive search bar allows users to query on SLA violations pertaining to an application or infrastructure.
+
+![logsearch_1](https://cloud.githubusercontent.com/assets/16559413/15549210/3b43e126-22c9-11e6-9dd1-af75f3adf770.png)
