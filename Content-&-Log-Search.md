@@ -10,7 +10,7 @@ When the user types **"Failed"** under description and click on any of the blue 
 
 ....if the user click the **"Log Search"**, the following image with the alert summary on openstack cloud infrastructure and the relevant data on security can be seen....
 
-![Screen shot of the alert summary](images/Alert Summary.png)
+![logsearch_1](https://cloud.githubusercontent.com/assets/16559413/15530105/f86b7f20-226f-11e6-8a43-b4f101bd82da.png)
 
 
 ....followed by a screen with type of the fields allowing the user to see and monitor the activity of the servers through server manager
