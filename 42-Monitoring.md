@@ -12,7 +12,7 @@ Clicking on the **System Load** subtab, shows the current and defined values of 
 Clicking on the **Performance** subtab, shows additional information on business service metrics. User can get a quick overview of the current latency and throughput vs SLA and the number of SLA violations that occur. This is shown in the picture below.
 
 ![Screen Shot of Performance](https://github.com/networks42/N42/wiki/images/Performance.png)
-
+![Screen Shot of Performance](https://github.com/networks42/N42/wiki/images/logsearch.png)
 
 ***
 
@@ -69,5 +69,4 @@ In the 42Monitoring page, the **Console** tab provides real-time metrics graphic
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=-OGVifcLNNA"><img 
 src="http://img.youtube.com/vi/-OGVifcLNNA/0.jpg"  alt="Video" width="240" height="180" border="10" /></a>
-
 
