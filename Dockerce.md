@@ -1,6 +1,8 @@
 The user sign in 
 ![login](https://cloud.githubusercontent.com/assets/16559413/15530139/3291d73a-2270-11e6-9585-088da78535e7.png)
 
+Once we logged in we can see the summary page without graphs
+![slasummary_without_graph](https://cloud.githubusercontent.com/assets/16559413/15531010/7b59e6b0-2275-11e6-86e5-2224bd4d136f.png)
 
 The 42Monitoring **Summary** page shows the current state of application and infrastructure in relation to the established SLA expectations. Additionally, it acts as a central dash board that displays health status that are directly correlated to the services and infrastructure. Health status and business service guarantee can be viewed based on the **System Load**, **Performance**, **Reliability**, **Security** and **Availability**. The health of the services and servers are color coded:
 * **Green** shows that the system is in optimal performance.
@@ -14,3 +16,11 @@ By selecting the application. we can see the application infrastructure.
 ![application_dropdown](https://cloud.githubusercontent.com/assets/16559413/15530144/3ecce418-2270-11e6-822c-9ac53af010bd.png)
 
 In this summary page we can see the apache vm cpu utilization.
+![slasummary_apache_vm_cpu_util](https://cloud.githubusercontent.com/assets/16559413/15530880/ac3c72da-2274-11e6-9fd8-c830c0fdff38.png)
+
+By clicking on Hosts, we can see the number of apache instances running.
+![slasummary_apache_vms](https://cloud.githubusercontent.com/assets/16559413/15530927/f9558eee-2274-11e6-94ab-5572d6705fa1.png)
+
+We can also see the response time of apache service.
+![slasummary_with_apache_responsetime](https://cloud.githubusercontent.com/assets/16559413/15530963/2bdf0f66-2275-11e6-81fc-3a5dd41fa5c6.png)
+
