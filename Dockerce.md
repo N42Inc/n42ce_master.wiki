@@ -29,8 +29,16 @@ In Mutlilayer page we can see the detailed view of communications between the ap
 
 The rearranged view of Multilayer for better view of application flow is as follows.
 ![multilayer_model1_rearranged](https://cloud.githubusercontent.com/assets/16559413/15531150/5557fb72-2276-11e6-8cf5-b102f1a4dff1.png)
- 
+
+In Virtual Network tab,We can see the infrastructure tree .
+![virtualnetwork_1](https://cloud.githubusercontent.com/assets/16559413/15549333/b4c5647a-22c9-11e6-855c-b4a51bb1d531.png)
+
+Once the docker swarm is configured .We can see the detialed veiw of nodes in the cluster.Also the containers running
+each node.To have more insight we can check Status of each container like its memory,Cpu and so on
+![virtualnetwork_2](https://cloud.githubusercontent.com/assets/16559413/15549382/e5987be6-22c9-11e6-80fb-4dbb5ee29367.png)
+
 We can see the sub components health of the service.The Haproxy service subcomponent health looks like.
+
 ![multilayer_haproxy_model2](https://cloud.githubusercontent.com/assets/16559413/15548516/6b839d48-22c6-11e6-978e-aa84cfbb3f0d.png)
 
 ![multilayer_haproxy_model2_service_instance](https://cloud.githubusercontent.com/assets/16559413/15548656/01825cee-22c7-11e6-9b3c-42d10600aee4.png)
