@@ -44,3 +44,12 @@ We can see the Cpu utilization of each node in multilayer.
 Haproxy response times in Multilayer view
 ![multilayer_model3_haproxy_responsetime](https://cloud.githubusercontent.com/assets/16559413/15548966/129b7578-22c8-11e6-9e84-1a1159ccab27.png)
 
+The SubSLA view for haproxy service is as follows.
+![subsla_haproxy_model2](https://cloud.githubusercontent.com/assets/16559413/15549132/da2b9c62-22c8-11e6-8bb8-742c55184604.png)
+
+In the SubSLA page,we can the communication path of Haproxy VM ,to which service it is talking to.
+![subsla_haproxy](https://cloud.githubusercontent.com/assets/16559413/15549068/855ab4de-22c8-11e6-8d61-932202d86dc1.png)
+
+We can the response time for each url in the following screen.
+![subsla_haproxy_callurls](https://cloud.githubusercontent.com/assets/16559413/15549101/afd9198a-22c8-11e6-9751-99ae05ff9171.png)
+
