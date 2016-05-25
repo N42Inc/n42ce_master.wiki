@@ -40,3 +40,7 @@ The Multilayer view of a service gives the clean idea on what metrics the actual
 
 We can see the Cpu utilization of each node in multilayer.
 ![multilayer_model3_node_cput_util](https://cloud.githubusercontent.com/assets/16559413/15548789/90270fb2-22c7-11e6-8e24-6b52b9f1cebf.png)
+
+Haproxy response times in Multilayer view
+![multilayer_model3_haproxy_responsetime](https://cloud.githubusercontent.com/assets/16559413/15548966/129b7578-22c8-11e6-9e84-1a1159ccab27.png)
+
