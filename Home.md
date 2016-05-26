@@ -3,8 +3,14 @@ The Objective of N42s solution is to provide:
 *     business reliability and predictability (Business SLA & Policies) to
 *     mission critical workloads in a dynamic, distributed and shared environments
 
-[User Guide](https://github.com/N42Inc/n42ce_master/wiki/N42Ops-User-Interface--Overview): N42Ops overview page gives a quick view on the features available for dynamic docker container monitoring and SLA performance analytics.
-The N42 Docker Agent could simply collect all container metrics and containers application dependency.Application dependency visualize the how containers talking each other.
+[User Guide](https://github.com/N42Inc/n42ce_master/wiki/N42Ops-User-Interface--Overview): N42Ops overview page gives a quick view on the features available for dynamic docker container monitoring and SLA performance analytics.<br />
+* The N42 Docker Agent could simply collect all container metrics and containers application dependency.Application dependency visualize the how containers talking each other.
+
+* The Control Plane shown below:
+
+![screenshot_1](https://cloud.githubusercontent.com/assets/16559413/15564340/e80d1b56-232e-11e6-960e-b3d216975d7e.png)
+
+
 
 ##Automated Monitoring of Services & Applications in Swarm Cluster
 Dockerhub: https://hub.docker.com/u/n42inc/
