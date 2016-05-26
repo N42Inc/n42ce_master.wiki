@@ -35,10 +35,10 @@ It provides monitoring of your containers , visual map of applications on contai
 
 ## Deployment steps:
 * Drop a mail to info@networks42.com for the key
-* Launch n42inc/n42ce_master on swarm master node and change the key environment variable with provided key
-	docker run --net=host   -e key=carbon -it --name=n42ce_master -d  n42inc/n42ce_master:latest
-* Launch n42inc/n42ce_slave  launch on swarm slave node’s change key environment variable with provided key
-	docker run --net=host --privileged --volume=/var/lib/docker/:/var/lib/docker:ro    --volume=/:/n42/  --volume=/sys/fs/cgroup/:/sys/fs/cgroup/:ro -e key=carbon  -it --name=n42ce_slave -d  n42inc/n42ce_slave:latest
+* Launch n42inc/n42ce_master on swarm master node and change the key environment variable with provided key<br />
+	<em>docker run --net=host   -e key=carbon -it --name=n42ce_master -d  n42inc/n42ce_master:latest<\em><br />
+* Launch n42inc/n42ce_slave  launch on swarm slave node’s change key environment variable with provided key<br />
+	<em>docker run --net=host --privileged --volume=/var/lib/docker/:/var/lib/docker:ro    --volume=/:/n42/  --volume=/sys/fs/cgroup/:/sys/fs/cgroup/:ro -e key=carbon  -it --name=n42ce_slave -d  n42inc/n42ce_slave:latest</em><br />
 * Port opens on firewall:<br />
      <strong>On swarm master node </strong> :<br />
          redis: Port:6379  IP: 52.73.171.150<br /> 
