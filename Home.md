@@ -30,7 +30,7 @@ It provides monitoring of your containers , visual map of applications on contai
 * Zero configuration, zero integration — just launch and go!
 * Automatically detects applications, containers, hosts.
 * No kernel modules, no agents, no special libraries, no coding.
-##Deployment steps:
+## Deployment steps:
 * Drop a mail to info@networks42.com for the key
 * Launch n42inc/n42ce_master on swarm master node and change the key environment variable with provided key
 	docker run --net=host   -e key=carbon -it --name=n42ce_master -d  n42inc/n42ce_master:latest
