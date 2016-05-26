@@ -23,13 +23,16 @@ Github: https://github.com/N42Inc
 * Automatic Application Health. 
 * Contextual Diagnosis  - Load and error rate. 
 It provides monitoring of your containers , visual map of applications on containers and  multilayer views of  containers.
-##Features
+
+## Features
 * Swarm cluster monitoring (servers and containers on servers)
-###Topology discovery:
+
+### Topology discovery:
 * Generates the container topology by analysing the traffic in between the containers(even there are in different nodes) and also identifies services in those container
 * Zero configuration, zero integration — just launch and go!
 * Automatically detects applications, containers, hosts.
 * No kernel modules, no agents, no special libraries, no coding.
+
 ## Deployment steps:
 * Drop a mail to info@networks42.com for the key
 * Launch n42inc/n42ce_master on swarm master node and change the key environment variable with provided key
