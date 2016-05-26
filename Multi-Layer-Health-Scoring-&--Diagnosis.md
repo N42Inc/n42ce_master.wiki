@@ -1,25 +1,23 @@
+* The **Mutli-Layer** tab gives the user a view of the distributed services that are running and also provides a view of  the virtual server that is interacting with each of those services
+![multilayer_model1](https://cloud.githubusercontent.com/assets/16559413/15565939/bcc6016c-233b-11e6-8ac5-568d25853eef.png)
 
-#### Multi-Layer Health Scoring & Diagnosis Video (New Version)
+* The rearranged view of Multilayer.
+![multilayer_model1_rearranged](https://cloud.githubusercontent.com/assets/16559413/15565958/d1ffbdc0-233b-11e6-9f6c-6be9f3e28feb.png)
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=iit8C_1VGFI"><img src="http://img.youtube.com/vi/iit8C_1VGFI/0.jpg"  alt="Video" width="240" height="180" border="10" /></a>
+* The detailed information about the lists of sub component that make a particular service can be seen in this picture followed by a graph that gives a full view of all the possible dependencies that are affecting the health of a particular service, in this case, the green colored **Haproxy** is shown in detail. 
+![multilayer_haproxy_model2_vm](https://cloud.githubusercontent.com/assets/16559413/15565963/dff0d3b0-233b-11e6-8d50-bfeb79a3c4d9.png)
 
+* The Sub component that make up the service are showed large circles, and the dependent component contributing to it are shown in small circles. When the user click on the orange colored large circle, in this case **Haproxy Instance**, the user will be able to get a full view of all the possible dependencies and the health of the selected server as shown.
+![multilayer_haproxy_model2_service_instance](https://cloud.githubusercontent.com/assets/16559413/15566023/3c62a862-233c-11e6-8a74-5fe846fc7ad6.png)
 
-####Video (Old Version)
-
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=jORfSOCYPEI"><img src="http://img.youtube.com/vi/jORfSOCYPEI/0.jpg"  alt="Video" width="240" height="180" border="10" /></a>
-
-
-
-
-
-The **Mutli-Layer** tab gives the user a view of the distributed services that are running and also provides a view of  the virtual server that is interacting with each of those services
-
-
-The detailed information about the lists of sub component that make a particular service can be seen in this picture followed by a graph that gives a full view of all the possible dependencies that are affecting the health of a particular service, in this case, the orange colored **Neutron** is shown in detail. 
-
-
-The Sub component that make up the service are showed large circles, and the dependent component contributing to it are shown in small circles. When the user click on the orange colored large circle, in this case **VSwitch Agent**, the user will be able to get a full view of all the possible dependencies and the health of the selected server as shown in t
-
+* In model 3 view, We can see the detailed topology in a tree format of particular service with all its dependencies.Here
+for example we are looking into **haproxy service** model 3 view.
+![multilayer_model3](https://cloud.githubusercontent.com/assets/16559413/15566121/bc371550-233c-11e6-8a3b-9b35f0f53769.png)
+* We can see the cpu utilization and response times of particular nodes by clicking on them.
+![multilayer_model3_cpu_util](https://cloud.githubusercontent.com/assets/16559413/15566153/e497a3e8-233c-11e6-8bbb-bd225b178454.png)
+* response time.
+![multilayer_model3_haproxy_responsetime](https://cloud.githubusercontent.com/assets/16559413/15566169/f18f4394-233c-11e6-8126-0609f3c09114.png)
+ 
 
 
 
