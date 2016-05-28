@@ -34,12 +34,14 @@ It provides monitoring of your containers , visual map of applications on contai
 * No kernel modules, no agents, no special libraries, no coding.
 
 ## Deployment steps:
-* Drop a mail to info@networks42.com for the key
-* Launch n42inc/n42ce_master on swarm master node and change the key environment variable with provided key<br />
-	<em>docker run --net=host   -e key=carbon -it --name=n42ce_master -d  n42inc/n42ce_master:latest</em><br />
-* Launch n42inc/n42ce_slave  launch on swarm slave node’s change key environment variable with provided key<br />
-	<em>docker run --net=host --privileged --volume=/var/lib/docker/:/var/lib/docker:ro    --volume=/:/n42/  --volume=/sys/fs/cgroup/:/sys/fs/cgroup/:ro -e key=carbon  -it --name=n42ce_slave -d  n42inc/n42ce_slave:latest</em><br />
-* Port opens on firewall:<br />
+* Send a mail to info@networks42.com for the key
+* wget -O n42inc_communityedition.sh https://raw.githubusercontent.com/N42Inc/docker-compose/master/n42inc_communityedition.sh && sudo bash n42inc_communityedition.sh <key>
+
+Requirements:
+      1.docker compose
+      2.python
+
+* Port used for communication with cloud server:<br />
      <strong>On swarm master node </strong> :<br />
          redis: Port:6379  IP: 52.73.171.150<br /> 
     <strong> On swarm slave nodes </strong>:<br /> 
