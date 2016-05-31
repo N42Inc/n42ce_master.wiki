@@ -29,7 +29,6 @@ It provides monitoring of your containers , visual map of applications on contai
 * Generates the container topology by analysing the traffic in between the containers(even there are in different nodes) and also identifies services in those container
 * Zero configuration, zero integration — just launch and go!
 * Automatically detects applications, containers, hosts.
-* No kernel modules, no agents, no special libraries, no coding.
 
 ## Deployment steps:
 * Send a mail to info@networks42.com for the key
