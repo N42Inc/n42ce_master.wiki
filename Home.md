@@ -31,20 +31,16 @@ It provides monitoring of your containers , visual map of applications on contai
 * Automatically detects applications, containers, hosts.
 
 ## Deployment steps:
-* Send a mail to info@networks42.com for the key
-* wget -O n42inc_communityedition.sh https://raw.githubusercontent.com/N42Inc/docker-compose/master/n42inc_communityedition.sh && sudo bash n42inc_communityedition.sh <key>
+* Send a mail to info@networks42.com for the key (We will replay back with login crediantials)
+* wget -O n42inc_communityedition.sh https://raw.githubusercontent.com/N42Inc/docker-compose/master/n42inc_communityedition.sh && sudo bash n42inc_communityedition.sh <<key>>
+* Log into http://54.67.112.100:8080/  with provided crediantials
 
-Requirements:
-      1.docker compose
-      2.python
-
-* Port used for communication with cloud server:<br />
-     <strong>On swarm master node </strong> :<br />
-         redis: Port:6379  IP: 52.73.171.150<br /> 
-    <strong> On swarm slave nodes </strong>:<br /> 
-	redis: Port:6379  IP: 52.73.171.150<br />   
- 	tsdb : Port:4343  IP: 52.8.104.253<br />
-* Log into http://54.67.112.100:8080/  with provided crediantials.
+## Requirements:
+* Docker Compose
+* Python 2.7
+* Port should open your firewall
+    * Port:6379,  IP: 52.73.171.150
+    * Port:4343,  IP: 52.8.104.253
 
 ## Working:
 * The container “n42ce_master”,  listens the swarm events and notifies the “n42ce_slave” container if there is an event such as start, stop, creat. Thus, it should be in swarm master node.
