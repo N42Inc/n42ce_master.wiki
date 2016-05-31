@@ -25,9 +25,7 @@ Github: https://github.com/N42Inc
 It provides monitoring of your containers , visual map of applications on containers and  multilayer views of  containers.
 
 ## Features
-* Swarm cluster monitoring (servers and containers on servers)
-
-### Topology discovery:
+* Swarm cluster monitoring (servers and containers)
 * Generates the container topology by analysing the traffic in between the containers(even there are in different nodes) and also identifies services in those container
 * Zero configuration, zero integration — just launch and go!
 * Automatically detects applications, containers, hosts.
