@@ -1,7 +1,7 @@
 The Objective of N42s solution is to provide:
-*     low touch fine grained monitoring to support 
-*     business reliability and predictability (Business SLA & Policies) to
-*     mission critical workloads in a dynamic, distributed and shared environments
+*     Low touch fine grained monitoring to support 
+*     Business reliability and predictability (Business SLA & Policies) to
+*     Mission critical workloads in a dynamic, distributed and shared environments
 
 [User Guide](https://github.com/N42Inc/n42ce_master/wiki/N42Ops-User-Interface--Overview): N42Ops overview page gives a quick view on the features available for dynamic docker container monitoring and SLA performance analytics.<br />
 * The N42 Docker Agent could simply collect all container metrics and containers application dependency.Application dependency visualize the how containers talking each other.
