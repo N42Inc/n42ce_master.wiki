@@ -51,6 +51,6 @@ Requirements:
 * The container “n42ce_slave”,  monitor the containers in the node which yields two info.<br />
 <strong>Container Metrics</strong>: Continuously collects the data such as CPU, memory, page faults, etc of containers in the node and pushes to TSDB.<br />
 <strong>Topology Discovery</strong>: Generates the container topology by analysing the traffic in between the containers(even there are in different nodes) and also identifies services in those container by using TCP port and docker labels,  once a container is launched in cluster i.e. notification from n42ce_master.
-* Launch this container in slave nodes of swarm
+
 
  
