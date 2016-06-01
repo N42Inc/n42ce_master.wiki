@@ -31,7 +31,7 @@ It provides monitoring of your containers , visual map of applications on contai
 * Automatically detects applications, containers, hosts.
 
 ## Deployment steps:
-* Send a mail to info@networks42.com for the key (We will replay back with login crediantials)
+* Send a mail to info@networks42.com for the key (We will reply back with login crediantials)
 * wget -O n42inc_communityedition.sh https://raw.githubusercontent.com/N42Inc/docker-compose/master/n42inc_communityedition.sh && sudo bash n42inc_communityedition.sh <<key>>
 * Log into http://54.67.112.100:8080/  with provided crediantials
 
