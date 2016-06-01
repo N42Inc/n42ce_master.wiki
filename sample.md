@@ -22,3 +22,10 @@ Operational complexity originates because of these challenges:
        - Dynamic Environments: High Fidelity & Low-touch Monitoring
        - Scale & Complexity: Real-time Diagnostics & Contextual Analytics.
        - Predictable Performance: Fine-grain Dynamic SLAs.
+
+[User Guide](https://github.com/N42Inc/n42ce_master/wiki/N42Ops-User-Interface--Overview): N42Ops overview page gives a quick view on the features available for dynamic docker container monitoring and SLA performance analytics.<br />
+* The N42 Docker Agent could simply collect all container metrics and containers application dependency.Application dependency visualize the how containers talking each other.
+
+* The Control Plane shown below:
+
+![screenshot_1](https://cloud.githubusercontent.com/assets/16559413/15564340/e80d1b56-232e-11e6-960e-b3d216975d7e.png)
