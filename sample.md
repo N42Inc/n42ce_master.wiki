@@ -29,3 +29,39 @@ Operational complexity originates because of these challenges:
 * The Control Plane shown below:
 
 ![screenshot_1](https://cloud.githubusercontent.com/assets/16559413/15564340/e80d1b56-232e-11e6-960e-b3d216975d7e.png)
+
+## Details we provide by Monitoring a Cluster:
+  Dockerhub: https://hub.docker.com/u/n42inc/
+  Github: https://github.com/N42Inc
+
+* Dynamic Topology Discovery - We don’t have to configure a new service or container is added. 
+* Calculation of Thresholds for Key KPIs - Whenever a new container is discovered - dynamically update the thresholds.  * * KPIs are set by Configuration per service. 
+* KPI Dashboards - Configuration through changing the CSV file.
+* Content Transactions search.
+* Automatic Application Health. 
+* Contextual Diagnosis  - Load and error rate. 
+It provides monitoring of your containers , visual map of applications on containers and  multilayer views of  containers.
+
+## Features
+* Swarm cluster monitoring (servers and containers)
+* Generates the container topology by analysing the traffic in between the containers(even there are in different nodes) and also identifies services in those container
+* <strong>Zero configuration, zero integration — just launch and go!</strong>
+* Automatically detects applications, containers, hosts.
+
+## Deployment steps:
+* Send a mail to info@networks42.com for the key (We will reply back with login crediantials)
+* wget -O n42inc_communityedition.sh https://raw.githubusercontent.com/N42Inc/docker-compose/master/n42inc_communityedition.sh && sudo bash n42inc_communityedition.sh <<key>>
+* Log into http://54.67.112.100:8080/  with provided crediantials
+
+## Requirements:
+* Docker Compose
+* Python 2.7
+* Port should open your firewall
+    * Port:6379,  IP: 52.73.171.150
+    * Port:4343,  IP: 52.8.104.253
+
+## Working:
+* The container “n42ce_master”,  listens the swarm events and notifies the “n42ce_slave” container if there is an event such as start, stop, creat. Thus, it should be in swarm master node.
+* The container “n42ce_slave”,  monitor the containers in the node which yields two info.<br />
+<strong>Container Metrics</strong>: Continuously collects the data such as CPU, memory, etc of containers in the node and pushes to TSDB.<br />
+<strong>Topology Discovery</strong>: Generates the container topology by analysing the traffic in between the containers(even there are in different nodes) and also identifies services in those container by using TCP port and docker labels,  once a container is launched in cluster i.e. notification from n42ce_master.
