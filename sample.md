@@ -1,4 +1,4 @@
-##  Why monitoring a cluster of containers matters!!!
+##  Why automated monitoring of Services and applications in a swarm cluster matters!!!
 
 * The answer is Straightforward. Running software in production without monitoring is like driving without visibility: you have no idea if you’re about to crash, or how to stay on the road.
 * The need for monitoring is very crucial for safe deployments in production.So the monitoring address the following Solution:
