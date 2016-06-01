@@ -34,8 +34,8 @@ Operational complexity originates because of these challenges:
   Dockerhub: https://hub.docker.com/u/n42inc/
   Github: https://github.com/N42Inc
 
-* Dynamic Topology Discovery - We don’t have to configure a new service or container is added. 
-* Calculation of Thresholds for Key KPIs - Whenever a new container is discovered - dynamically update the thresholds.  * * KPIs are set by Configuration per service. 
+* Dynamic Topology Discovery - you don’t have to configure a new service or container is added. 
+* Calculation of Thresholds for Key KPIs - Whenever a new container is discovered - dynamically youupdate the thresholds.  * KPIs are set by Configuration per service. 
 * KPI Dashboards - Configuration through changing the CSV file.
 * Content Transactions search.
 * Automatic Application Health. 
