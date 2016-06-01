@@ -17,7 +17,7 @@ Operational complexity originates because of these challenges:
 ## The N42 Solution
 
 * N42 provides Real-time Diagnostics and SLA monitoring for Modern Applications with integrations into Cluster Management.
-* Ops42 addresses the operational challenges faced by enterprises with a number of advantages over conventional      application performance management and monitoring solutions, including the ability to provide:
+* N42 addresses the operational challenges faced by enterprises with a number of advantages over conventional      application performance management and monitoring solutions, including the ability to provide:
      
        - Dynamic Environments: High Fidelity & Low-touch Monitoring
        - Scale & Complexity: Real-time Diagnostics & Contextual Analytics.
