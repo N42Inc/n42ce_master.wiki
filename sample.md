@@ -2,9 +2,9 @@
 
 The answer is Straightforward. Running software in production without monitoring is like driving a car without visibility: you have no idea if you’re about to crash, or how to stay on the road.
 
-The monitoring should address the following Problems:
-* Application performance bottlenecks 
-* Errors or fault in your application deployment
+The monitoring should address the following problems:
+* Application performance bottlenecks detection
+* Errors or fault detection in your application deployment
 
 With the acceleration of dynamic infrastructures like containers, the challenges to monitor these dynamic environments also increasing proportionally. 
  
