@@ -6,7 +6,7 @@ The monitoring should address the following problems:
 * Application performance bottlenecks detection
 * Errors or fault detection in your application deployment
 
-With the acceleration of dynamic infrastructures like containers, the challenges to monitor these dynamic environments also increasing proportionally. 
+With the acceleration of dynamic infrastructures like containers, the challenges to monitor these dynamic environments are also increasing proportionally. 
  
 ###  Challenges of operating Modern applications:
 
