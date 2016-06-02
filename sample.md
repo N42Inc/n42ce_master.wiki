@@ -1,9 +1,10 @@
-##  Why automated monitoring of Services and applications in a swarm cluster matters!!!
+##  Why automated monitoring of Services and applications matters!!!
 
-* The answer is Straightforward. Running software in production without monitoring is like driving without visibility: you have no idea if you’re about to crash, or how to stay on the road.
-* The need for monitoring is very crucial for safe deployments in production.So the monitoring address the following Solution:
-       - Monitoring application performance helps you to identify bottlenecks or errors of your application.
-* With the acceleration of dynamic infrastructures like containers,the challenges to monitor these dynamic environments also increasing proportionally. 
+The answer is Straightforward. Running software in production without monitoring is like driving a car without visibility: you have no idea if you’re about to crash, or how to stay on the road.
+The monitoring should address the following Problems:
+       - Application performance bottlenecks 
+       - Errors or fault in your application deployment
+With the acceleration of dynamic infrastructures like containers, the challenges to monitor these dynamic environments also increasing proportionally. 
  
 ###  Challenges of operating Modern applications:
 
